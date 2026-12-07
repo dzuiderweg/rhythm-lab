@@ -1,0 +1,18 @@
+{
+  "package_name": "Rhythm Lab Sample Analysis",
+  "id": "com.renzui.rhythm-lab-analysis",
+  "title": "Rhythm Lab",
+  "version": "0.70.50",
+  "manufacturer": "Renzui",
+  "sdk_version": "3.1.1.44",
+  "min_luna_version": "3.1.2",
+  "engines": [
+    "luna"
+  ],
+  "html": "analysis.html",
+  "target": "window",
+  "floating": true,
+  "show_with_session": false,
+  "width": 1728,
+  "height": 985
+}
