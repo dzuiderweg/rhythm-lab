@@ -4,7 +4,7 @@ Rhythm Lab is a LUNA add-on for discovering grooves in a loop or sample. Load au
 
 ## Install
 
-Download [Rhythm-Lab-0.70.50.lunaaddon](https://github.com/dzuiderweg/rhtymn-lab/releases/download/v0.70.50/Rhythm-Lab-0.70.50.lunaaddon) and open it in LUNA. The add-on requires LUNA 3.1.2 or later.
+Download [Rhythm-Lab-0.70.50.lunaaddon](https://github.com/dzuiderweg/rhythm-lab/releases/download/v0.70.50/Rhythm-Lab-0.70.50.lunaaddon) and open it in LUNA. The add-on requires LUNA 3.1.2 or later.
 
 ## Try it
 
