@@ -30,7 +30,7 @@ Slices is home to the Pattern Builder. Click the grid to generate a random patte
 
 Give your pattern a steady pulse. Choose slices from the **Low**, **Mid**, **High**, or **Mixed** group and pick where they land on the grid. Depending on your loop, some groups may be empty.
 
-![Place hits with placement, hit density and level controls for a group](https://raw.githubusercontent.com/dzuiderweg/rhythm-lab/v0.70.69/images/place-hits.png)
+![Place hits with placement, hit density and level controls for a group](https://raw.githubusercontent.com/dzuiderweg/rhythm-lab/v0.70.69-listing.3/images/place-hits.png)
 
 **Try this.** Turn on **Low**, choose **Every main beat**, and raise **Hit density** to 100%. Count along and listen for a low hit on each beat.
 
