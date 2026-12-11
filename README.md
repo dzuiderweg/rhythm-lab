@@ -4,6 +4,8 @@ Rhythm Lab is a place to experiment. Drop in a loop or load a clip from LUNA, th
 
 Try moving one control while you listen. When a groove catches your ear, keep its timing and swap the slices, or add a hit on the downbeat to give each bar a little more structure. Save a **Snapshot** when you hear something you like, then keep experimenting.
 
+&nbsp;
+
 ![Rhythm Lab workspace with the source above the three rhythm editors](https://raw.githubusercontent.com/dzuiderweg/rhythm-lab/v0.70.69/images/overview.png)
 
 The four sections let you shape how the slices sound, choose when they play, and add accents and repeats.
@@ -14,6 +16,8 @@ Source shows your loop and where each slice starts. As each slice plays, its gro
 
 Like the melody or chords in a sample? Click **Create stems** in the top bar, mute the **Drums** lane, and build a new pattern from the parts you like.
 
+&nbsp;
+
 ![Source waveform with slice markers, group indicators and the Shape pad](https://raw.githubusercontent.com/dzuiderweg/rhythm-lab/v0.70.69/images/source.png)
 
 **Try this.** While the loop plays, move the **Shape** dot toward **Short** and **Sharp**. Listen for the gaps opening up between hits.
@@ -21,6 +25,8 @@ Like the melody or chords in a sample? Click **Create stems** in the top bar, mu
 ## Slices
 
 Slices is home to the Pattern Builder. Click the grid to generate a random pattern. Like the rhythm but want to try different sounds? Click **New slices** to swap the sounds while keeping the timing.
+
+&nbsp;
 
 ![Pattern Builder with a grid for generating rhythms and arrows at either end of the step row](https://raw.githubusercontent.com/dzuiderweg/rhythm-lab/v0.70.69/images/slices.png)
 
@@ -30,6 +36,8 @@ Slices is home to the Pattern Builder. Click the grid to generate a random patte
 
 Give your pattern a steady pulse. Choose slices from the **Low**, **Mid**, **High**, or **Mixed** group and pick where they land on the grid. Depending on your loop, some groups may be empty.
 
+&nbsp;
+
 ![Place hits with placement, hit density and level controls for a group](https://raw.githubusercontent.com/dzuiderweg/rhythm-lab/v0.70.69-listing.3/images/place-hits.png)
 
 **Try this.** Turn on **Low**, choose **Every main beat**, and raise **Hit density** to 100%. Count along and listen for a low hit on each beat.
@@ -37,6 +45,8 @@ Give your pattern a steady pulse. Choose slices from the **Low**, **Mid**, **Hig
 ## Rhythm FX
 
 In **Repeat**, choose where on the grid a hit can trigger echoes. **Same slice** echoes the original hit. **Related slice** looks for a similar sound in your loop. For a different feel, **Answer** plays into the gaps and **Syncopate** adds accents leading into stronger beats. You can also use both together.
+
+&nbsp;
 
 ![Rhythm FX with the Repeat switch, beat positions, spacing and four repeat levels](https://raw.githubusercontent.com/dzuiderweg/rhythm-lab/v0.70.69/images/rhythm-fx.png)
 
