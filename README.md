@@ -2,9 +2,11 @@
 
 Rhythm Lab is a place to experiment. Drop in a loop or load a clip from LUNA, then press **Play**. A little randomness can turn a familiar sample into rhythms and melodies you might never have thought to play. Try it on that loop you’ve heard in a dozen tracks and make it your own.
 
-When a groove catches your ear, keep its timing and swap the slices, or add a hit on the downbeat to anchor the bar. Save a **Snapshot** to recall the patterns and settings while that sample is loaded.
+Try moving one control while you listen. When a groove catches your ear, keep its timing and swap the slices, or add a hit on the downbeat to give each bar a little more structure. Save a **Snapshot** when you hear something you like, then keep experimenting.
 
 ![Rhythm Lab workspace with the source above the three rhythm editors](https://raw.githubusercontent.com/dzuiderweg/rhythm-lab/v0.70.69/images/overview.png)
+
+The four sections let you shape how the slices sound, choose when they play, and add accents and repeats.
 
 ## Source
 
@@ -18,11 +20,11 @@ Like the melody or chords in a sample? Click **Create stems** in the top bar, mu
 
 ## Slices
 
-Click the Pattern Builder grid to generate a rhythm. Arrange patterns across bars to give the phrase some structure. If you like the timing, click **New slices** to hear the same rhythm with different pieces of the sample.
+Slices is home to the Pattern Builder. Click the grid to generate a random pattern. Like the rhythm but want to try different sounds? Click **New slices** to swap the sounds while keeping the timing.
 
 ![Pattern Builder with a grid for generating rhythms and arrows at either end of the step row](https://raw.githubusercontent.com/dzuiderweg/rhythm-lab/v0.70.69/images/slices.png)
 
-**Try this.** While the loop plays, click **←** or **→** at either end of the step row to shift the pattern one step earlier or later. Listen for where the hits land against the click.
+**Try this.** While the loop plays, click **←** or **→** at either end of the step row to shift the pattern one step earlier or later. Tap your foot and listen for where the hits land against the beat.
 
 ## Place hits
 
@@ -38,12 +40,12 @@ In **Repeat**, choose where on the grid a hit can trigger echoes. **Same slice**
 
 ![Rhythm FX with the Repeat switch, beat positions, spacing and four repeat levels](https://raw.githubusercontent.com/dzuiderweg/rhythm-lab/v0.70.69/images/rhythm-fx.png)
 
-**Try this.** Start with a sparse pattern that hits a weak sixteenth. Turn on **Rhythm FX**, choose **Repeat → Weak 16ths**, and set the four repeat levels to **50%, 0%, 25%, 100%**. Listen for the gap on the second repeat and the accent on the fourth.
+**Try this.** Start with a medium to sparse pattern that has a hit on a weak sixteenth. Turn on **Rhythm FX**, choose **Repeat**, and select **Weak 16ths**. Set the four **Repeat levels** from left to right to **50%, 0%, 25%, and 100%**. Listen for the gap on the second repeat and the accent on the fourth. Switch **Repeat sound** between **Same slice** and **Related slice** to hear how the phrase changes.
 
 When you hear a groove you want to build on, choose **Send to LUNA**.
 
 ## Install
 
-Download **Rhythm-Lab.lunaaddon** and open it in LUNA 3.1.2 or later. Tested on macOS. [Download the latest release](https://github.com/dzuiderweg/rhythm-lab/releases/latest)
+Open the `.lunaaddon` from the [latest release](https://github.com/dzuiderweg/rhythm-lab/releases/latest) in LUNA 3.1.2 or later. Testing has focused on macOS.
 
 [Third-party notices](https://github.com/dzuiderweg/rhythm-lab/blob/main/THIRD-PARTY-NOTICES.txt)
