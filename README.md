@@ -1,6 +1,6 @@
 # Rhythm Lab
 
-Rhythm Lab is a LUNA add-on for finding unexpected grooves in familiar samples. Drop in a loop or load a clip from your session, then press **Play**. Rhythm Lab slices the audio and plays the pieces in a new order. Sometimes you’ll keep the loop it makes. Sometimes it’s the feel of it that gives you an idea for a tune.
+Rhythm Lab is a place to experiment. Drop in a loop or load a clip from LUNA, then press **Play**. A little randomness can turn a familiar sample into rhythms and melodies you might never have thought to play. Try it on that loop you’ve heard in a dozen tracks and make it your own.
 
 When a groove catches your ear, keep its timing and swap the slices, or add a hit on the downbeat to anchor the bar. Save a **Snapshot** to recall the patterns and settings while that sample is loaded.
 
