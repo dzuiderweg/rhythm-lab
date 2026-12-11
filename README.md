@@ -24,7 +24,7 @@ Slices is home to the Pattern Builder. Click the grid to generate a random patte
 
 ![Pattern Builder with a grid for generating rhythms and arrows at either end of the step row](https://raw.githubusercontent.com/dzuiderweg/rhythm-lab/v0.70.69/images/slices.png)
 
-**Try this.** While the loop plays, click **←** or **→** at either end of the step row to shift the pattern one step earlier or later. Tap your foot and listen for where the hits land against the beat.
+**Try this.** While the loop plays, click **←** or **→** at either end of the step row to shift the pattern one step earlier or later. Moving the sequence can affect the groove.
 
 ## Place hits
 
