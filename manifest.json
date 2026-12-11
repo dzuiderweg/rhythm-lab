@@ -1,8 +1,13 @@
 {
-  "package_name": "Rhythm Lab Sample Analysis",
+  "package_name": "Rhythm Lab",
   "id": "com.renzui.rhythm-lab-analysis",
   "title": "Rhythm Lab",
-  "version": "0.70.50",
+  "version": "0.70.69",
+  "icon": "app_icon.png",
+  "categories": [
+    "Create",
+    "Editing"
+  ],
   "manufacturer": "Renzui",
   "sdk_version": "3.1.1.44",
   "min_luna_version": "3.1.2",
