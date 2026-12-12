@@ -42,7 +42,7 @@ In **Repeat**, choose where on the grid a hit can trigger echoes. **Same slice**
 
 **Try this.** Start with a medium to sparse pattern that has a hit on a weak sixteenth. Turn on **Rhythm FX**, choose **Repeat**, and select **Weak 16ths**. Set the four **Repeat levels** from left to right to **50%, 0%, 25%, and 100%**. Listen for the gap on the second repeat and the accent on the fourth. Switch **Repeat sound** between **Same slice** and **Related slice** to hear how the phrase changes.
 
-When you hear a groove you want to build on, choose **Send to LUNA**.
+If the groove sounds quiet, click **Auto Gain** beside **Mix Gain**. It sets the level once for playback and your next send. When you hear a groove you want to build on, choose **Send to LUNA**.
 
 ## Install
 
